@@ -1,0 +1,130 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selenium Locators Practice</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .form-section {
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f4f4f4;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Selenium Locators Practice</h1>
+
+        <!-- Text Fields -->
+        <div class="form-section" id="text-section">
+            <h2>Text Fields</h2>
+            <input type="text" id="username" placeholder="Enter Username">
+            <input type="password" name="password" placeholder="Enter Password">
+            <input type="email" class="email-field" placeholder="Enter Email">
+        </div>
+
+        <!-- Buttons -->
+        <div class="form-section" id="button-section">
+            <h2>Buttons</h2>
+            <button id="submit-btn">Submit</button>
+            <button name="cancel-btn" class="btn secondary">Cancel</button>
+            <input type="button" value="Click Me" id="click-btn">
+        </div>
+
+        <!-- Checkboxes and Radio Buttons -->
+        <div class="form-section" id="checkbox-radio-section">
+            <h2>Checkboxes and Radio Buttons</h2>
+            <label>
+                <input type="checkbox" id="agree" name="terms"> I Agree to Terms
+            </label>
+            <label>
+                <input type="radio" name="gender" value="male"> Male
+            </label>
+            <label>
+                <input type="radio" name="gender" value="female"> Female
+            </label>
+        </div>
+
+        <!-- Dropdown -->
+        <div class="form-section" id="dropdown-section">
+            <h2>Dropdown</h2>
+            <select id="country" name="country">
+                <option value="">Select Country</option>
+                <option value="us">Serbia</option>
+                <option value="uk">Ireland</option>
+                <option value="in">Greece</option>
+            </select>
+        </div>
+
+        <!-- Links -->
+        <div class="form-section" id="links-section">
+            <h2>Links</h2>
+            <a href="https://example.com" id="example-link">Go to Example</a>
+            <a href="#" class="disabled-link">Disabled Link</a>
+        </div>
+
+        <!-- Table -->
+        <div class="form-section" id="table-section">
+            <h2>Table</h2>
+            <table id="data-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Role</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>QA</td>
+                        <td>Admin</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Agile</td>
+                        <td>Editor</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Images -->
+        <div class="form-section" id="image-section">
+            <h2>Images</h2>
+            <img src="https://via.placeholder.com/150" alt="Placeholder Image" id="placeholder-img">
+        </div>
+    </div>
+</body>
+</html>
+

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ROOT>
+	<PARENT>
+		<!-- Sibling nodes sharing the same parent -->
+		<CHILD1>
+			<!-- Descendants of CHILD1 -->
+			<DESCENDANT1>Value 1</DESCENDANT1>
+			<DESCENDANT2>Value 2</DESCENDANT2>
+		</CHILD1>
+		<CHILD2>
+			<!-- Descendants of CHILD2 -->
+			<DESCENDANT1>Value 3</DESCENDANT1>
+			<DESCENDANT2>Value 4</DESCENDANT2>
+		</CHILD2>
+	</PARENT>
+</ROOT>
